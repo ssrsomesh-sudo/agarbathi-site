@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sugandh Agarbathi | Hand-rolled incense sticks in Hyderabad</title>
+<meta name="description" content="Hand-rolled agarbathi made with natural herbs, flowers and resins. Order sandalwood, rose, masala and dhoop online via WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#10201c;      /* deep pine */
+  --ink-2:#17302a;
+  --ash:#ece9e4;
+  --ash-dim:#b9c2bd;
+  --marigold:#f0a81c;
+  --ember:#d4552b;
+  --serif:'Fraunces',Georgia,serif;
+  --sans:'Figtree',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--ash);font:400 1.0625rem/1.6 var(--sans)}
+img,svg{max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--marigold);outline-offset:3px}
+.wrap{width:min(1120px,92%);margin-inline:auto}
+
+header{position:sticky;top:0;z-index:5;background:rgba(16,32,28,.94);backdrop-filter:blur(8px);border-bottom:1px solid #ffffff1a}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{font:600 1.4rem var(--serif);text-decoration:none}
+nav{display:flex;gap:1.4rem;align-items:center}
+nav a{text-decoration:none;color:var(--ash-dim);font-weight:500}
+nav a:hover{color:var(--ash)}
+.btn{display:inline-block;background:var(--marigold);color:#1a1405;font-weight:600;padding:.7rem 1.3rem;border-radius:999px;text-decoration:none;border:0;cursor:pointer;font-size:1rem;font-family:inherit}
+.btn:hover{background:#ffc04a}
+.btn.ghost{background:transparent;color:var(--ash);border:1.5px solid var(--ash-dim)}
+.btn.ghost:hover{border-color:var(--marigold);color:var(--marigold)}
+@media(max-width:640px){nav a:not(.btn){display:none}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:5rem 0 6rem;min-height:78vh;display:flex;align-items:center}
+.hero .wrap{position:relative;z-index:1}
+h1{font:600 clamp(2.6rem,7vw,5.2rem)/1.04 var(--serif);max-width:12ch;letter-spacing:-.01em}
+.hero p{max-width:46ch;margin:1.4rem 0 2rem;color:var(--ash-dim);font-size:1.15rem}
+.hero .actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.stick{position:absolute;right:14%;bottom:0;width:6px;height:46%;background:linear-gradient(#7a4a2a,#4b2c18);border-radius:3px}
+.stick::before{content:"";position:absolute;top:-4px;left:-1px;width:8px;height:10px;border-radius:50%;background:var(--ember);box-shadow:0 0 14px 4px #d4552b99}
+.smoke{position:absolute;right:calc(14% - 90px);bottom:46%;width:186px;height:60%;pointer-events:none}
+.smoke path{fill:none;stroke:var(--ash);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420;opacity:.55;animation:rise 7s ease-out infinite}
+.smoke path:nth-child(2){animation-delay:1.4s;opacity:.35}
+.smoke path:nth-child(3){animation-delay:2.8s;opacity:.25}
+@keyframes rise{0%{stroke-dashoffset:420;opacity:0}15%{opacity:.6}100%{stroke-dashoffset:0;opacity:0}}
+@media(max-width:760px){.stick,.smoke{right:6%;opacity:.5}.smoke{right:calc(6% - 90px)}}
+@media(prefers-reduced-motion:reduce){.smoke path{animation:none;stroke-dashoffset:0;opacity:.3}}
+
+section{padding:4.5rem 0}
+h2{font:600 clamp(1.8rem,4vw,2.7rem)/1.15 var(--serif);margin-bottom:.6rem}
+.lead{color:var(--ash-dim);max-width:55ch;margin-bottom:2.4rem}
+
+/* products */
+.products{background:var(--ink-2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.6rem}
+.item{background:var(--ink);border:1px solid #ffffff1a;border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.swatch{height:170px;display:grid;place-items:center;font:600 1.1rem var(--serif);color:#fff;text-align:center;padding:1rem}
+/* Replace each .swatch with: <img src="images/name.webp" alt="..." loading="lazy"> */
+.item .body{padding:1.2rem 1.3rem 1.4rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.item h3{font:600 1.3rem var(--serif)}
+.notes{color:var(--ash-dim);font-size:.97rem}
+.meta{font-size:.92rem;color:var(--ash-dim);border-top:1px solid #ffffff1a;padding-top:.6rem;margin-top:auto}
+.price{font:600 1.15rem var(--sans);color:var(--marigold)}
+.item .btn{margin-top:.6rem;text-align:center}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:2.2rem}
+.why h3{font:600 1.25rem var(--serif);margin-bottom:.3rem;color:var(--marigold)}
+.why p{color:var(--ash-dim)}
+
+/* order steps (a real sequence) */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.6rem;counter-reset:s;list-style:none;padding:0}
+.steps li{counter-increment:s;border-left:3px solid var(--marigold);padding-left:1rem}
+.steps li::before{content:"Step " counter(s);display:block;font-weight:600;color:var(--marigold);font-size:.95rem}
+
+/* contact */
+.contact{background:var(--ink-2)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:3rem}
+form{display:grid;gap:1rem}
+label{display:grid;gap:.3rem;font-weight:500}
+input,textarea,select{font:inherit;padding:.75rem .9rem;border-radius:4px;border:1px solid #ffffff40;background:var(--ink);color:var(--ash)}
+textarea{min-height:110px;resize:vertical}
+.info p{margin-bottom:.8rem}
+.info a{color:var(--marigold)}
+footer{padding:2rem 0;border-top:1px solid #ffffff1a;color:var(--ash-dim);font-size:.95rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Sugandh</a>
+    <nav aria-label="Main">
+      <a href="#fragrances">Fragrances</a>
+      <a href="#about">Why Sugandh</a>
+      <a href="#order">How to order</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="#" data-wa="Hi, I'd like to place an order.">WhatsApp us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" style="padding-bottom:6rem">
+    <div class="stick" aria-hidden="true"></div>
+    <svg class="smoke" viewBox="0 0 186 400" aria-hidden="true" preserveAspectRatio="none">
+      <path d="M93 400 C40 330 150 280 90 210 C40 150 140 100 95 0"/>
+      <path d="M95 400 C150 340 40 290 100 220 C150 160 50 90 92 0"/>
+      <path d="M90 400 C70 340 130 300 95 230 C60 170 120 80 98 0"/>
+    </svg>
+    <div class="wrap">
+      <h1>Hand-rolled incense for the quiet hour</h1>
+      <p>Natural herbs, flowers and resins, rolled by hand and dried slowly in the sun. No charcoal dust, no harsh perfume. Just fragrance that settles a room.</p>
+      <div class="actions">
+        <a class="btn" href="#fragrances">Browse fragrances</a>
+        <a class="btn ghost" href="#" data-wa="Hi, can you share your full catalogue?">Get the catalogue</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="products" id="fragrances">
+    <div class="wrap">
+      <h2>Our fragrances</h2>
+      <p class="lead">Every pack is sealed to keep the aroma fresh. Tap Order to send us a ready-made WhatsApp message.</p>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>Made the slow way</h2>
+      <p class="lead">Replace this with your own story: who started the business, where you roll the sticks, and how long you have been doing it.</p>
+      <div class="why">
+        <div><h3>Natural ingredients</h3><p>Sandalwood powder, rose petals, guggul and herbs. List your real ingredients here.</p></div>
+        <div><h3>Hand-rolled</h3><p>Each stick is rolled and dried by our team in Hyderabad, never rushed.</p></div>
+        <div><h3>Burns clean</h3><p>Even, steady burn of about 40 minutes per stick. Update with your tested figure.</p></div>
+        <div><h3>Fair pricing</h3><p>Direct from the maker, so you skip the middlemen.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="order" style="background:var(--ink-2)">
+    <div class="wrap">
+      <h2>How to order</h2>
+      <p class="lead">No account or checkout needed.</p>
+      <ol class="steps">
+        <li><strong>Pick your fragrances</strong><br>Choose one or several from the list above.</li>
+        <li><strong>Message us on WhatsApp</strong><br>The Order button fills in the message for you.</li>
+        <li><strong>Pay and receive</strong><br>Pay by UPI. We ship across India in 3 to 5 days.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" style="background:var(--ink)">
+    <div class="wrap cols">
+      <div>
+        <h2>Send us a message</h2>
+        <form id="form">
+          <label>Your name<input name="name" required autocomplete="name"></label>
+          <label>Phone number<input name="phone" type="tel" required autocomplete="tel"></label>
+          <label>What would you like to order?<textarea name="msg" required placeholder="e.g. 2 packs of Sandalwood, 1 pack of Rose"></textarea></label>
+          <button class="btn" type="submit">Send on WhatsApp</button>
+        </form>
+      </div>
+      <div class="info">
+        <h2>Visit or call</h2>
+        <p>Sugandh Agarbathi<br>Your street address,<br>Hyderabad, Telangana 500000</p>
+        <p>Phone: <a href="tel:+919999999999">+91 99999 99999</a><br>Email: <a href="mailto:hello@yourdomain.in">hello@yourdomain.in</a></p>
+        <p>Open Monday to Saturday, 10 am to 7 pm</p>
+        <!-- Paste your Google Maps embed iframe here -->
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Sugandh Agarbathi. All rights reserved.</span>
+    <span>Burn incense in a ventilated room and keep away from children and pets.</span>
+  </div>
+</footer>
+
+<script>
+/* ===== EDIT THESE ===== */
+const WHATSAPP_NUMBER = "919999999999"; // country code + number, no + or spaces
+const PRODUCTS = [
+  {name:"Sandalwood",  notes:"Warm, creamy and woody. Our most loved everyday fragrance.", pack:"Pack of 100 sticks, 40 min burn", price:"₹120", color:"#7a5230"},
+  {name:"Rose",        notes:"Fresh petals with a soft, sweet finish.",                    pack:"Pack of 100 sticks, 35 min burn", price:"₹110", color:"#9c3a50"},
+  {name:"Masala",      notes:"A rich blend of herbs, resins and spices for pooja.",        pack:"Pack of 100 sticks, 45 min burn", price:"₹130", color:"#8a4b1e"},
+  {name:"Jasmine",     notes:"Light, floral and calming. Good for evenings.",              pack:"Pack of 100 sticks, 35 min burn", price:"₹110", color:"#5f7f4d"},
+  {name:"Guggul Dhoop",notes:"Thick, earthy smoke used in temples and festivals.",         pack:"Box of 20 dhoop sticks",          price:"₹150", color:"#4a4a58"},
+  {name:"Pooja Combo", notes:"Sandalwood, rose and masala together. A good first order.",  pack:"3 packs plus a brass holder",     price:"₹399", color:"#a8741a"}
+];
+/* ======================= */
+
+const wa = t => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(t)}`;
+
+document.getElementById('grid').innerHTML = PRODUCTS.map(p => `
+  <article class="item">
+    <div class="swatch" style="background:${p.color}">${p.name}</div>
+    <div class="body">
+      <h3>${p.name}</h3>
+      <p class="notes">${p.notes}</p>
+      <p class="meta">${p.pack}</p>
+      <p class="price">${p.price}</p>
+      <a class="btn" href="${wa('Hi, I would like to order: ' + p.name + ' (' + p.pack + ')')}" target="_blank" rel="noopener">Order on WhatsApp</a>
+    </div>
+  </article>`).join('');
+
+document.querySelectorAll('[data-wa]').forEach(a => {
+  a.href = wa(a.dataset.wa);
+  a.target = '_blank'; a.rel = 'noopener';
+});
+
+document.getElementById('form').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  const text = `Hi, I'm ${f.get('name')} (${f.get('phone')}). ${f.get('msg')}`;
+  window.open(wa(text), '_blank', 'noopener');
+});
+</script>
+</body>
+</html>
